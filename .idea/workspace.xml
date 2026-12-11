@@ -5,17 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="08ad205e-b4bd-4e81-a30b-8ef8559906e4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/auth.html" beforeDir="false" afterPath="$PROJECT_DIR$/auth.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart.html" beforeDir="false" afterPath="$PROJECT_DIR$/cart.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/checkout.html" beforeDir="false" afterPath="$PROJECT_DIR$/checkout.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/menu.html" beforeDir="false" afterPath="$PROJECT_DIR$/menu.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/product-chiken.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-chiken.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/product-lamb.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-lamb.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/product-spicy.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-spicy.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/product-tajik.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-tajik.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/product-uzbek.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-uzbek.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/profile.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles/style.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -85,7 +77,7 @@
       <workItem from="1796923515004" duration="6865000" />
       <workItem from="1796985148797" duration="3859000" />
       <workItem from="1796989576375" duration="1719000" />
-      <workItem from="1796991981992" duration="811000" />
+      <workItem from="1796991981992" duration="2097000" />
     </task>
     <servers />
   </component>
