@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SANJ·PLOV — Вход</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <img src="images/main/Logo.svg" alt="Логотип">
+        <a class="brand" href="index.html">SANJ-PLOV</a>
+    </div>
+
+    <input class="nav-checkbox" type="checkbox" id="nav-toggle">
+    <label class="menu-toggle" for="nav-toggle">☰</label>
+
+    <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="index.html#about">О нас</a>
+        <a href="index.html#restaurants">Рестораны</a>
+        <a href="cart.html">Корзина</a>
+        <a href="profile.html">Профиль</a>
+    </nav>
+
+    <div class="header-actions">
+        <a class="login-link" href="auth.html">Войти</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- Заголовок страницы -->
+    <section class="page-heading">
+        <div class="container">
+            <span class="eyebrow">Личный кабинет</span>
+            <h1>Войдите, чтобы продолжить</h1>
+            <p>Всё важное о ваших заказах в одном месте</p>
+        </div>
+    </section>
+
+    <!-- Форма входа -->
+    <div class="container form-layout">
+        <div class="form-card">
+            <div class="auth-tabs">
+                <span class="filter-chip active">Вход</span>
+                <span class="filter-chip">Регистрация</span>
+            </div>
+
+            <h2>С возвращением!</h2>
+
+            <div class="field">
+                <label for="email">Электронная почта</label>
+                <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="name@example.com"
+                >
+            </div>
+
+            <div class="field">
+                <label for="password">Пароль</label>
+                <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        autocomplete="current-password"
+                        placeholder="Введите пароль"
+                >
+            </div>
+
+            <div class="button button-block" aria-disabled="true">
+                Вход и регистрация отключены
+            </div>
+
+            <p class="form-note">
+                Это только демонстрационная страница. Без JavaScript, сервера
+                и базы данных создание аккаунтов и вход невозможны.
+            </p>
+        </div>
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-left">
+        <div class="logo">
+            <img src="images/main/Logo.svg" alt="Логотип">
+            <a class="brand" href="index.html">SANJ-PLOV</a>
+        </div>
+        <div class="socials">
+            <a href="mailto:hello@sanj-plov.ru"><img src="images/main/email.svg" alt="почта"></a>
+            <a href="tel:88005553555"><img src="images/main/phone.svg" alt="телефон"></a>
+            <a href="#"><img src="images/main/vk.svg" alt="ВК"></a>
+        </div>
+    </div>
+
+    <div class="footer-right">
+        <p>О вкусе, который объединяет.</p>
+        <small>© 2026 SANJ-PLOV · Все права защищены</small>
+    </div>
+</footer>
+
+</body>
+</html>

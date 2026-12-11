@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SANJ·PLOV — Меню</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="logo">
+        <img src="images/main/Logo.svg" alt="Логотип">
+        <a class="brand" href="index.html">SANJ-PLOV</a>
+    </div>
+
+    <input class="nav-checkbox" type="checkbox" id="nav-toggle">
+    <label class="menu-toggle" for="nav-toggle">☰</label>
+
+    <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a href="menu.html">Меню</a>
+        <a href="index.html#about">О нас</a>
+        <a href="index.html#restaurants">Рестораны</a>
+        <a href="cart.html">Корзина</a>
+        <a href="profile.html">Профиль</a>
+    </nav>
+
+    <div class="header-actions">
+        <a class="login-link" href="auth.html">Войти</a>
+    </div>
+</header>
+
+<main>
+    <section class="page-heading">
+        <div class="container">
+            <span class="eyebrow">Меню / Подробности</span>
+            <h1>Наше меню</h1>
+            <p>Выберите любимый вкус востока</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <input id="menu-search" class="search-box" type="search" placeholder="Найти блюдо..." aria-label="Поиск блюд">
+            <div class="filter-bar">
+                <button class="filter-chip active" data-filter="Все">Все</button>
+                <button class="filter-chip" data-filter="Таджикский">Таджикский</button>
+                <button class="filter-chip" data-filter="Узбекский">Узбекский</button>
+                <button class="filter-chip" data-filter="Традиционный">Традиционный</button>
+                <button class="filter-chip" data-filter="Куриный">Куриный</button>
+                <button class="filter-chip" data-filter="Острый">Острый</button>
+            </div>
+            <div class="food-grid" id="menu-grid"></div>
+        </div>
+        <div class="container">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">SANJ·PLOV</span>
+                    <h2>Блюда меню</h2>
+                    <p>
+                        Все позиции представлены ниже. Откройте карточку блюда,
+                        чтобы посмотреть описание и цену.
+                    </p>
+                </div>
+            </div>
+
+            <div class="food-grid">
+                <article class="food-card">
+                    <a class="food-image" href="product-uzbek.html">
+                        <img src="images/main/plov-uz.png" alt="Узбекский плов">
+                        <span>Хит продаж</span>
+                    </a>
+                    <div class="food-info">
+                        <small>Узбекский · 350 г</small>
+                        <h3><a href="product-uzbek.html">Узбекский плов</a></h3>
+                        <p>Рассыпчатый рис, нежная говядина, морковь и ароматные специи.</p>
+                        <div class="food-buy">
+                            <strong>420 ₽</strong>
+                            <a class="button button-small" href="product-uzbek.html">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <a class="food-image" href="product-tajik.html">
+                        <img src="images/main/plov-tj.png" alt="Таджикский плов">
+                        <span>Традиция</span>
+                    </a>
+                    <div class="food-info">
+                        <small>Таджикский · 350 г</small>
+                        <h3><a href="product-tajik.html">Таджикский плов</a></h3>
+                        <p>Насыщенный вкус, сочное мясо, нут и традиционные специи.</p>
+                        <div class="food-buy">
+                            <strong>450 ₽</strong>
+                            <a class="button button-small" href="product-tajik.html">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <a class="food-image" href="product-lamb.html">
+                        <img src="images/main/plov-sheep.png" alt="Плов с бараниной">
+                        <span>Выбор гостей</span>
+                    </a>
+                    <div class="food-info">
+                        <small>Традиционный · 350 г</small>
+                        <h3><a href="product-lamb.html">Плов с бараниной</a></h3>
+                        <p>Классический плов с мягкой бараниной и золотистой морковью.</p>
+                        <div class="food-buy">
+                            <strong>490 ₽</strong>
+                            <a class="button button-small" href="product-lamb.html">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <a class="food-image" href="product-chiken.html">
+                        <img src="images/catalog/plov-chiken.png" alt="Плов с курицей">
+                        <span>Локализация</span>
+                    </a>
+                    <div class="food-info">
+                        <small>Куриный · 320 г</small>
+                        <h3><a href="product-chiken.html">Плов с курицей</a></h3>
+                        <p>Лёгкий ароматный плов с филе цыплёнка и пряностями.</p>
+                        <div class="food-buy">
+                            <strong>360 ₽</strong>
+                            <a class="button button-small" href="product-chiken.html">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="food-card">
+                    <a class="food-image" href="product-spicy.html">
+                        <img src="images/catalog/plov-spicy.png" alt="Острый плов">
+                        <span>Особенный</span>
+                    </a>
+                    <div class="food-info">
+                        <small>Острый · 300 г</small>
+                        <h3><a href="product-spicy.html">Острый плов</a></h3>
+                        <p>Пикантный рис с перцем чили, паприкой и восточными нотами.</p>
+                        <div class="food-buy">
+                            <strong>390 ₽</strong>
+                            <a class="button button-small" href="product-spicy.html">Подробнее</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-left">
+        <div class="logo">
+            <img src="images/main/Logo.svg" alt="Логотип">
+            <a class="brand" href="index.html">SANJ-PLOV</a>
+        </div>
+        <div class="socials">
+            <a href="mailto:hello@sanj-plov.ru"><img src="images/main/email.svg" alt="почта"></a>
+            <a href="tel:88005553555"><img src="images/main/phone.svg" alt="телефон"></a>
+            <a href="#"><img src="images/main/vk.svg" alt="ВК"></a>
+        </div>
+    </div>
+
+    <div class="footer-right">
+        <p>О вкусе, который объединяет.</p>
+        <small>© 2026 SANJ-PLOV · Все права защищены</small>
+    </div>
+</footer>
+
+</body>
+</html>
