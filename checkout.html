@@ -10,8 +10,10 @@
 
 <header class="site-header">
     <div class="logo">
-        <img src="images/main/Logo.svg" alt="Логотип">
-        <a class="brand" href="index.html">SANJ-PLOV</a>
+        <a class="logo" href="index.html">
+            <img src="images/main/Logo.svg" alt="Логотип">
+            <span class="brand">SANJ-PLOV</span>
+        </a>
     </div>
 
     <input class="nav-checkbox" type="checkbox" id="nav-toggle">
@@ -32,8 +34,6 @@
 </header>
 
 <main>
-
-    <!-- Заголовок страницы -->
     <section class="page-heading">
         <div class="container">
             <span class="eyebrow">Готовим с любовью</span>
@@ -42,7 +42,6 @@
         </div>
     </section>
 
-    <!-- Форма заказа -->
     <div class="container form-layout">
         <div class="form-card">
             <h2>Данные получателя</h2>
@@ -55,16 +54,11 @@
             <div class="field-row">
                 <div class="field">
                     <label for="phone">Телефон</label>
-                    <input
-                            id="phone"
-                            name="phone"
-                            type="tel"
-                            placeholder="+7 (___) ___-__-__"
-                    >
+                    <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__">
                 </div>
                 <div class="field">
                     <label for="payment">Оплата</label>
-                    <input id="payment" value="Демонстрационная оплата" readonly>
+                    <input id="payment" value="Банковская карта">
                 </div>
             </div>
 
@@ -75,27 +69,17 @@
 
             <div class="field">
                 <label for="comment">Комментарий к заказу</label>
-                <textarea
-                        id="comment"
-                        name="comment"
-                        placeholder="Например, домофон или пожелания"
-                ></textarea>
+                <textarea id="comment" name="comment" placeholder="Например, домофон или пожелания"></textarea>
             </div>
 
             <div class="summary-line total">
                 <span>К оплате</span>
-                <b>—</b>
+                <b>952 ₽</b>
             </div>
 
             <div class="button button-block" aria-disabled="true">
-                Оформление недоступно в статической версии
+                Оформить заказ
             </div>
-
-            <p class="form-note">
-                Это демонстрационный макет. Без JavaScript, сервера и базы данных
-                сайт не может отправить или сохранить заказ. Введённые данные
-                никуда не передаются.
-            </p>
         </div>
     </div>
 
@@ -104,8 +88,10 @@
 <footer class="site-footer">
     <div class="footer-left">
         <div class="logo">
-            <img src="images/main/Logo.svg" alt="Логотип">
-            <a class="brand" href="index.html">SANJ-PLOV</a>
+            <a class="logo" href="index.html">
+                <img src="images/main/Logo.svg" alt="Логотип">
+                <span class="brand">SANJ-PLOV</span>
+            </a>
         </div>
         <div class="socials">
             <a href="mailto:hello@sanj-plov.ru"><img src="images/main/email.svg" alt="почта"></a>

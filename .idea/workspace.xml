@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="08ad205e-b4bd-4e81-a30b-8ef8559906e4" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/auth.html" beforeDir="false" afterPath="$PROJECT_DIR$/auth.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cart.html" beforeDir="false" afterPath="$PROJECT_DIR$/cart.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/checkout.html" beforeDir="false" afterPath="$PROJECT_DIR$/checkout.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/menu.html" beforeDir="false" afterPath="$PROJECT_DIR$/menu.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/product-chiken.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-chiken.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/product-lamb.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-lamb.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/product-spicy.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-spicy.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/product-tajik.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-tajik.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/product-uzbek.html" beforeDir="false" afterPath="$PROJECT_DIR$/product-uzbek.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/profile.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3N63hmnFqrcLhVMNWfuOXtfvUZm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/ahmed/Downloads/SANJ-PLOV3/images/catalog",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images\catalog" />
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images\profile" />
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images\catalog" />
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images\main" />
+      <recent name="C:\Users\ahmed\Downloads\SANJ-PLOV3\images" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10315.144" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="08ad205e-b4bd-4e81-a30b-8ef8559906e4" name="Changes" comment="" />
+      <created>1796553816442</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796553816442</updated>
+      <workItem from="1796553820756" duration="5552000" />
+      <workItem from="1796912944382" duration="628000" />
+      <workItem from="1796919815489" duration="3641000" />
+      <workItem from="1796923515004" duration="6865000" />
+      <workItem from="1796985148797" duration="3859000" />
+      <workItem from="1796989576375" duration="1719000" />
+      <workItem from="1796991981992" duration="811000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
