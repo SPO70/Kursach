@@ -361,6 +361,11 @@ button {
     gap: 13px
 }
 
+.tablet-row {
+    display: flex;
+    gap: 1rem;
+}
+
 .feature {
     padding: 17px 20px;
     background: var(--panel);
@@ -873,6 +878,11 @@ button {
 
     .profile-layout {
         grid-template-columns: 230px 1fr
+    }
+    .tablet-row {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
     }
 }
 
