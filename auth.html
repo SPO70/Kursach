@@ -45,11 +45,12 @@
             <h2>С возвращением!</h2>
             <div class="field">
                 <label for="email">Электронная почта</label>
-                <input id="email" name="email" type="email" placeholder="name@example.com">
+                <input id="email" name="email" type="email" placeholder="name@example.com" minlength="8" required>
             </div>
             <div class="field">
                 <label for="password">Пароль</label>
-                <input id="password" name="password" type="password" placeholder="Введите пароль">
+                <input id="password" name="password" type="password" placeholder="Введите пароль"
+                       pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" maxlength="10" minlength="8" required>
             </div>
             <div class="button button-block">Вход</div>
         </div>
@@ -74,5 +75,6 @@
         <small>© 2026 SANJ-PLOV · Все права защищены</small>
     </div>
 </footer>
+<script src="scripts/auth.js"></script>
 </body>
 </html>

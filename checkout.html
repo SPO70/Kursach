@@ -37,34 +37,41 @@
         </div>
     </section>
     <div class="container form-layout">
-        <div class="form-card">
+        <form class="form-card" id="checkout-form">
             <h2>Данные получателя</h2>
             <div class="field">
                 <label for="name">Ваше имя</label>
-                <input id="name" name="name" placeholder="Как к вам обращаться?">
+                <input id="name" name="name" placeholder="Как к вам обращаться?" required>
             </div>
             <div class="field-row">
                 <div class="field">
                     <label for="phone">Телефон</label>
-                    <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__">
+                    <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" minlength="11"
+                           maxlength="20" required>
                 </div>
                 <div class="field">
                     <label for="payment">Оплата</label>
-                    <input id="payment" value="Банковская карта">
+                    <input id="payment" value="Банковская карта" readonly>
                 </div>
             </div>
             <div class="field">
                 <label for="address">Адрес доставки</label>
-                <input id="address" name="address" placeholder="Улица, дом, квартира">
+                <input id="address" name="address" placeholder="Улица, дом, квартира" required>
             </div>
             <div class="field">
                 <label for="comment">Комментарий к заказу</label>
                 <textarea id="comment" name="comment" placeholder="Например, домофон или пожелания"></textarea>
             </div>
-            <div class="summary-line total">
-                <span>К оплате</span><b>24 041,25 ₽</b>
-            </div>
-            <button class="button button-block">Оформить заказ</button>
+            <div class="summary-line total"><span>К оплате</span><b>24 041,25 ₽</b></div>
+            <button class="button button-block" type="submit">Оформить заказ</button>
+        </form>
+    </div>
+    <div class="order-modal" id="order-modal" hidden>
+        <div class="order-modal-content">
+            <h2>Спасибо за ваш заказ!</h2>
+            <p>Наш сотрудник свяжется с вами для уточнения последних деталей и выбора ресторана, откуда будет доставлен
+                плов.</p>
+            <button class="button button-block" id="close-modal" type="button">Понятно</button>
         </div>
     </div>
 </main>
@@ -87,5 +94,6 @@
         <small>© 2026 SANJ-PLOV · Все права защищены</small>
     </div>
 </footer>
+<script src="scripts/checkout.js"></script>
 </body>
 </html>
