@@ -2,19 +2,24 @@
 
 :root {
     --bg: #171D2B;
-    --panel: #2B3240;
+    --panel: #202838;
     --panel2: #283244;
     --ink: #F7F1E8;
     --muted: #A9ADBA;
     --gold: #E5A13A;
-    --gold2: #F39A24;
-    --line: rgba(255, 255, 255, .1);
+    --gold2: #F7B348;
+    --orange: #DC8A1F;
+    --line: rgba(247, 241, 232, .12);
+    --line-strong: rgba(247, 241, 232, .35);
+    --focus: rgba(229, 161, 58, .18);
+    --overlay: rgba(23, 29, 43, .92);
+    --shadow: rgba(23, 29, 43, .4);
     --radius: 18px;
     --max: 1180px;
 }
 
 .errors, .errors > * {
-    background: linear-gradient(180deg, #32363F 20%, #B85D28 80%);
+    background: linear-gradient(180deg, var(--bg) 20%, var(--orange) 80%);
     background-attachment: fixed;
     background-repeat: no-repeat;
     font-size: 2rem;
@@ -55,6 +60,19 @@ a {
     text-decoration: none;
 }
 
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.profile-action {
+    width: 100%;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
 button, input, textarea {
     font: inherit;
 }
@@ -89,7 +107,7 @@ button {
     align-items: center;
     gap: 42px;
     border-bottom: 1px solid var(--line);
-    background: #151b28;
+    background: var(--bg);
     position: sticky;
     align-content: center;
     top: 0;
@@ -112,7 +130,7 @@ button {
 
 .main-nav a, .header-actions a {
     font-size: 13px;
-    color: #d9dbe0;
+    color: var(--muted);
     transition: .2s;
 }
 
@@ -172,7 +190,7 @@ button {
 }
 
 .hero p {
-    color: #d1d1d0;
+    color: var(--muted);
     max-width: 500px;
     font-size: 16px;
 }
@@ -189,8 +207,8 @@ button {
     justify-content: center;
     align-items: center;
     gap: 8px;
-    background: linear-gradient(135deg, var(--gold2), #dc8a1f);
-    color: #201b17;
+    background: linear-gradient(135deg, var(--gold2), var(--orange));
+    color: var(--bg);
     border: 0;
     border-radius: 8px;
     padding: 13px 22px;
@@ -198,15 +216,21 @@ button {
     transition: transform .2s, filter .2s;
 }
 
-.button:hover {
+.button:hover:not(:disabled) {
     transform: translateY(-2px);
     filter: brightness(1.06);
+}
+
+.button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+    pointer-events: none;
 }
 
 .button-outline {
     background: transparent;
     color: var(--ink);
-    border: 1px solid rgba(255, 255, 255, .35);
+    border: 1px solid var(--line-strong);
 }
 
 .button-small {
@@ -230,8 +254,8 @@ button {
 }
 
 .section-warm {
-    background: linear-gradient(120deg, #9d591d, #d88727 55%, #a75d1e);
-    color: #fff;
+    background: linear-gradient(120deg, var(--orange), var(--gold) 55%, var(--orange));
+    color: var(--ink);
 }
 
 .section-warm > .container > div:last-of-type {
@@ -284,7 +308,7 @@ button {
     padding: 0;
     position: relative;
     border: 0;
-    background: #303746;
+    background: var(--panel2);
     overflow: hidden;
 }
 
@@ -303,7 +327,7 @@ button {
     position: absolute;
     top: 14px;
     left: 14px;
-    background: #1a2130e8;
+    background: var(--overlay);
     color: var(--gold2);
     padding: 5px 9px;
     border-radius: 20px;
@@ -349,7 +373,7 @@ button {
 }
 
 .about-copy p {
-    color: #c4c6cc;
+    color: var(--muted);
 }
 
 .feature-list {
@@ -388,8 +412,8 @@ button {
 }
 
 .restaurant-card {
-    background: #fff;
-    color: #202536;
+    background: var(--ink);
+    color: var(--bg);
     border-radius: 14px;
     padding: 26px 18px;
     min-height: 130px;
@@ -406,12 +430,12 @@ button {
 .restaurant-card span {
     font-size: 10px;
     letter-spacing: .2em;
-    color: #9b6629;
+    color: var(--orange);
 }
 
 .site-footer {
     padding: 34px max(24px, calc((100vw - var(--max)) / 2));
-    background: #111722;
+    background: var(--bg);
     border-top: 1px solid var(--line);
     display: flex;
     justify-content: space-between;
@@ -439,7 +463,7 @@ button {
 }
 
 .site-footer small {
-    color: #777f8d;
+    color: var(--muted);
     font-size: 11px;
 }
 
@@ -477,7 +501,7 @@ button {
     border: 1px solid var(--line);
     border-radius: 30px;
     background: transparent;
-    color: #c5c8cf ;
+    color: var(--muted);
     padding: 9px 16px;
     font-size: 12px;
 }
@@ -485,7 +509,7 @@ button {
 .filter-chip.active, .filter-chip:hover {
     background: var(--gold);
     border-color: var(--gold);
-    color: #211b16;
+    color: var(--bg);
 }
 
 .search-box {
@@ -501,7 +525,7 @@ button {
 
 .search-box:focus, input:focus, textarea:focus {
     border-color: var(--gold);
-    outline: 2px solid #e5a13a22;
+    outline: 2px solid var(--focus);
 }
 
 .product-layout {
@@ -613,7 +637,7 @@ button {
 
 .remove {
     font-size: 20px;
-    color: #e5a13a;
+    color: var(--gold);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -677,7 +701,7 @@ button {
     padding: 9px 10px;
     border: 1px solid var(--line);
     border-radius: 7px;
-    background: #171f2d;
+    background: var(--bg);
     color: var(--ink);
 }
 
@@ -714,7 +738,7 @@ button {
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 18px;
-    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 15px 50px var(--shadow);
     animation: modal-appear 0.3s ease;
 }
 
@@ -753,7 +777,7 @@ button {
 
 .field label {
     font-size: 12px;
-    color: #d4d5da;
+    color: var(--muted);
 }
 
 .field input, .field textarea {
@@ -761,7 +785,7 @@ button {
     padding: 13px 14px;
     border-radius: 8px;
     border: 1px solid var(--line);
-    background: #171f2d;
+    background: var(--bg);
     color: var(--ink);
 }
 
@@ -780,6 +804,21 @@ button {
     display: flex;
     gap: 10px;
     margin-bottom: 22px;
+}
+
+.auth-tabs button {
+    flex: 1;
+    background: transparent;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.auth-tabs button.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--bg);
 }
 
 .profile-layout {
@@ -806,7 +845,7 @@ button {
     border-radius: 50%;
     display: inline-grid;
     place-items: center;
-    background: linear-gradient(135deg, #f3b04c, #a75c20);
+    background: linear-gradient(135deg, var(--gold2), var(--orange));
 }
 
 .profile-side p {
@@ -835,6 +874,7 @@ button {
 .success-card p {
     color: var(--muted);
 }
+
 @media (max-width: 900px) {
     .site-header {
         gap: 20px;
@@ -861,7 +901,7 @@ button {
     }
 
     .profile-layout {
-        grid-template-columns: 230px 1fr
+        grid-template-columns: 230px 1fr;
     }
     .tablet-row {
         display: flex;
@@ -903,7 +943,7 @@ button {
         top: 66px;
         left: 0;
         right: 0;
-        background: #151b28;
+        background: var(--bg);
         padding: 18px 22px 22px;
         align-items: stretch;
         flex-direction: column;
@@ -1059,6 +1099,7 @@ button {
     .profile-side, .profile-main {
         padding: 19px;
     }
+
 }
 
 @media (min-width: 681px) and (max-width: 1024px) {
@@ -1089,4 +1130,10 @@ button {
     .container {
         width: calc(100% - 56px);
     }
+}
+.form-hint {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
 }
